@@ -30,7 +30,7 @@ function Login() {
       return;
     }
 
-    setError('Invalid credentials. Use admin@example.com and admin123');
+    setError('Invalid email or password');
   };
 
   return (
@@ -49,7 +49,7 @@ function Login() {
             <input
               type="email"
               name="email"
-              placeholder="admin@example.com"
+              placeholder="you@example.com"
               value={formData.email}
               onChange={handleChange}
             />
@@ -61,7 +61,7 @@ function Login() {
             <input
               type="password"
               name="password"
-              placeholder="admin123"
+              placeholder="Enter your password"
               value={formData.password}
               onChange={handleChange}
             />
@@ -72,11 +72,6 @@ function Login() {
           <button type="submit" className="primary-btn">Login</button>
         </form>
 
-        <div className="demo-credentials">
-          <strong>Demo Login</strong>
-          <span>Email: admin@example.com</span>
-          <span>Password: admin123</span>
-        </div>
       </section>
     </main>
   );
