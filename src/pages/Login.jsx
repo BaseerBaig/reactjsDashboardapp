@@ -8,21 +8,22 @@ function Login() {
   const navigate = useNavigate();
   const [formData, setFormData] = useState({ email: '', password: '' });
   const [error, setError] = useState('');
-// Baseer
+
   const handleChange = (event) => {
     const { name, value } = event.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
     setError('');
   };
 
-  console.log('Form data:', formData);
   const handleLoginButtonClick = () => {
     console.log('Login button clicked:', formData.email, formData.password);
   };
 
   const handleSubmit = (event) => {
+          console.log('Error: Please enter email and password',formData.email, formData.password);
+
     event.preventDefault();
-   console.log('Baseer',event); 
+  
     if (!formData.email || !formData.password) {
       setError('Please enter email and password');
       return;

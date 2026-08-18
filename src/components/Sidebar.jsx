@@ -6,6 +6,8 @@ const menuItems = [
   { label: 'Profile', path: '/app/profile', icon: User },
   { label: 'Reports', path: '/app/reports', icon: FileText },
   { label: 'Settings', path: '/app/settings', icon: Settings },
+  { label: 'Use Effect', path: '/use-effect', icon: FileText },
+  { label: 'Use State', path: '/use-state', icon: BarChart3 },
 ];
 
 function Sidebar() {

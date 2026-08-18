@@ -4,6 +4,8 @@ import Dashboard from '../pages/Dashboard.jsx';
 import Profile from '../pages/Profile.jsx';
 import Settings from '../pages/Settings.jsx';
 import Reports from '../pages/Reports.jsx';
+import UseEffect from '../pages/UseEffect.jsx';
+import UseState from '../pages/UseState.jsx';
 import ProtectedRoute from '../components/ProtectedRoute.jsx';
 import DashboardLayout from '../components/DashboardLayout.jsx';
 
@@ -26,8 +28,9 @@ function AppRoutes() {
           <Route path="profile" element={<Profile />} />
           <Route path="reports" element={<Reports />} />
           <Route path="settings" element={<Settings />} />
+          <Route path="/use-effect" element={<UseEffect />} />
+          <Route path="/use-state" element={<UseState />} />
         </Route>
-
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
